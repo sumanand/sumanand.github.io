@@ -1,51 +1,30 @@
+# Suman Anand — Developer Portfolio
 
-# Hi, I'm Suman Anand 👋
+Personal developer portfolio built with **React** and **Vite**, showcasing my Full Stack Web Development and Android Development work.
 
-### Full Stack Developer | React.js | Android Developer
+## Tech Stack
 
-B.Tech Computer Science Engineering student at
-Government Engineering College, Gopalganj.
+- **Framework:** React 19 + Vite
+- **Styling:** Modern CSS3 (Custom Properties, Grid, Flexbox, Responsive Design)
+- **Icons:** Lucide React
+- **Deployment:** GitHub Pages via GitHub Actions (with custom domain `sumancse.me`)
 
-I enjoy building real-world applications and solving
-practical problems through technology.
+## Local Development
 
-### 🚀 About Me
-- 💻 Interested in Full Stack Development
-- ⚛️ Working with React.js and JavaScript
-- 🔥 Experience with Firebase
-- 📱 Android Application Development
-- 🚀 Building student-focused digital products
-- 🎯 Currently exploring better software architecture
+```bash
+npm install
+npm run dev
+```
 
-### 🛠️ Tech Stack
+## Production Build
 
-**Languages**
-Java | JavaScript | Python | PHP
+```bash
+npm run build
+npm run preview
+```
 
-**Frontend**
-HTML | CSS | React.js
+## Contact
 
-**Backend & Database**
-Firebase | PHP | MySQL (if used)
-
-**Tools**
-Git | GitHub | VS Code | Android Studio
-
-### 🌟 Featured Projects
-
-**1. BeuWallah**
-An Android application providing academic resources
-and learning support for BEU students.
-
-**2. KitabWallah**
-An online printout ordering platform.
-
-**3. TECHयुग'26**
-Technical fest website and digital event solutions.
-
-*Some project source code is maintained privately.*
-
-### 📫 Connect With Me
-- LinkedIn: https://www.linkedin.com/in/suman-beuwallah/
-- GitHub: https://github.com/sumanand
-- Email: sumanshk13@gmail.com
+- **LinkedIn:** [linkedin.com/in/suman-anand-dev](https://www.linkedin.com/in/suman-anand-dev/)
+- **GitHub:** [github.com/sumanand](https://github.com/sumanand)
+- **Email:** [sumanshk13@gmail.com](mailto:sumanshk13@gmail.com)
