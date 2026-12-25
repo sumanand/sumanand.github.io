@@ -381,21 +381,23 @@ export default function App() {
                     </div>
                   </div>
 
-                  <div className="project-footer">
-                    {project.links.map((link) => (
-                      <a
-                        key={link.label}
-                        href={link.url}
-                        target="_blank"
-                        rel="noreferrer"
-                        className={`project-link ${link.primary ? 'primary' : ''}`}
-                      >
-                        <FolderGit2 size={14} />
-                        <span>{link.label}</span>
-                        <ExternalLink size={13} />
-                      </a>
-                    ))}
-                  </div>
+                  {project.links.length > 0 && (
+                    <div className="project-footer">
+                      {project.links.map((link) => (
+                        <a
+                          key={link.label}
+                          href={link.url}
+                          target="_blank"
+                          rel="noreferrer"
+                          className={`project-link ${link.primary ? 'primary' : ''}`}
+                        >
+                          <FolderGit2 size={14} />
+                          <span>{link.label}</span>
+                          <ExternalLink size={13} />
+                        </a>
+                      ))}
+                    </div>
+                  )}
                 </article>
               ))}
             </div>

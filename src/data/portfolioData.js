@@ -80,17 +80,12 @@ export const PROJECTS = [
         primary: true,
       },
       {
-        label: 'Documentation',
-        url: 'https://github.com/sumanand/beuwallah-showcase',
-        primary: false,
-      },
-      {
         label: 'Syllabus Dataset',
         url: 'https://github.com/sumanand/BEUSmartPrep',
         primary: false,
       },
     ],
-    visibility: 'Private Source · Public Showcase & Play Store',
+    visibility: 'Private Repo · Live on Play Store',
   },
   {
     id: 'kitabwallah',
@@ -105,14 +100,8 @@ export const PROJECTS = [
       'End-to-end full stack application development',
     ],
     stack: ['React.js', 'JavaScript', 'HTML5', 'CSS3', 'Firebase'],
-    links: [
-      {
-        label: 'Architecture Showcase',
-        url: 'https://github.com/sumanand/kitabwallah-showcase',
-        primary: true,
-      },
-    ],
-    visibility: 'Private Source · Public Showcase',
+    links: [],
+    visibility: 'Private Repository',
   },
   {
     id: 'techyug26',
@@ -127,14 +116,8 @@ export const PROJECTS = [
       'Technical coordination with fest organizers',
     ],
     stack: ['HTML5', 'CSS3', 'JavaScript', 'React.js', 'Firebase'],
-    links: [
-      {
-        label: 'Project Showcase',
-        url: 'https://github.com/sumanand/techyug26-showcase',
-        primary: true,
-      },
-    ],
-    visibility: 'Private Source · Public Showcase',
+    links: [],
+    visibility: 'Private Repository',
   },
   {
     id: 'gecg-library',
@@ -149,14 +132,8 @@ export const PROJECTS = [
       'PHP backend integrated with Firebase cloud storage',
     ],
     stack: ['PHP', 'Firebase', 'HTML5', 'CSS3', 'JavaScript'],
-    links: [
-      {
-        label: 'Project Showcase',
-        url: 'https://github.com/sumanand/gecg-library-showcase',
-        primary: true,
-      },
-    ],
-    visibility: 'Private Source · Public Showcase',
+    links: [],
+    visibility: 'Private Repository',
   },
   {
     id: 'shiksha-connect',
@@ -171,14 +148,8 @@ export const PROJECTS = [
       'Clean, mobile-responsive frontend',
     ],
     stack: ['HTML5', 'CSS3', 'JavaScript', 'React.js'],
-    links: [
-      {
-        label: 'Project Showcase',
-        url: 'https://github.com/sumanand/shiksha-connect-showcase',
-        primary: true,
-      },
-    ],
-    visibility: 'Private Source · Public Showcase',
+    links: [],
+    visibility: 'Private Repository',
   },
   {
     id: 'yt-downloader',
