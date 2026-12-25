@@ -117,6 +117,15 @@ export default function App() {
                 {item.label}
               </a>
             ))}
+            <a
+              href={PROFILE.github}
+              target="_blank"
+              rel="noreferrer"
+              className="nav-cta"
+              onClick={() => setMobileOpen(false)}
+            >
+              GitHub
+            </a>
           </nav>
         )}
       </header>
