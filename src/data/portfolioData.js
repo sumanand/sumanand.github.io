@@ -38,13 +38,13 @@ export const SKILL_GROUPS = [
 export const EXPERIENCE = [
   {
     period: '2026',
-    role: 'Technical Coordinator & Web Developer',
+    role: 'Lead Core',
     organization: "TECHयुग'26 — Government Engineering College, Gopalganj",
     type: 'Leadership & Web Development',
     points: [
-      'Built and maintained the official event website for the college’s annual technical fest.',
-      'Managed digital event management workflows for event listings, schedules, and participant coordination.',
-      'Collaborated with student teams and organizers to oversee technical coordination during the fest.',
+      'Served as Lead Core for the college’s annual technical fest, overseeing technical execution and event coordination.',
+      'Built and maintained the official event website and digital event management workflows.',
+      'Collaborated across student teams and organizers to manage schedules, registrations, and technical operations.',
     ],
   },
   {
@@ -111,9 +111,9 @@ export const PROJECTS = [
     description:
       'Official digital platform and event operations suite for Government Engineering College, Gopalganj’s annual technical fest, supporting event discovery and digital coordination.',
     highlights: [
-      'Event website design and responsive implementation',
-      'Digital event management workflows',
-      'Technical coordination with fest organizers',
+      'Served as Lead Core for the annual technical fest',
+      'Event website design and digital event management workflows',
+      'Core technical coordination with fest teams and organizers',
     ],
     stack: ['HTML5', 'CSS3', 'JavaScript', 'React.js', 'Firebase'],
     links: [],
@@ -182,9 +182,9 @@ export const ACHIEVEMENTS = [
     tag: 'Production Release',
   },
   {
-    title: "Technical Coordinator — TECHयुग'26",
+    title: "Lead Core — TECHयुग'26",
     detail:
-      'Led website development, digital event management, and technical coordination for Government Engineering College, Gopalganj’s technical fest.',
+      'Served as Lead Core for Government Engineering College, Gopalganj’s technical fest, leading website development, digital event management, and technical coordination.',
     tag: 'Leadership',
   },
   {
