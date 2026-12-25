@@ -174,7 +174,22 @@ export default function App() {
               </div>
             </div>
 
-            <div className="terminal-card" aria-label="Developer profile summary">
+            <div className="hero-right">
+              <div className="hero-profile-banner">
+                <img
+                  src="/suman-profile.jpg"
+                  alt="Suman Anand"
+                  className="hero-avatar"
+                />
+                <div>
+                  <div className="hero-profile-name">{PROFILE.name}</div>
+                  <div className="hero-profile-meta">
+                    B.Tech CSE (2024–2028) · GEC Gopalganj
+                  </div>
+                </div>
+              </div>
+
+              <div className="terminal-card" aria-label="Developer profile summary">
               <div className="terminal-header">
                 <div className="terminal-dots">
                   <span className="dot dot-red" />
@@ -222,6 +237,7 @@ export default function App() {
                   <span className="code-punct">{'}'}</span>
                 </code>
               </pre>
+              </div>
             </div>
           </div>
         </section>
