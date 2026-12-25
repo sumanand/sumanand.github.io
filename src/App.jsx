@@ -29,8 +29,9 @@ const NAV_ITEMS = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
   { label: 'Skills', href: '#skills' },
-  { label: 'Experience', href: '#experience' },
   { label: 'Projects', href: '#projects' },
+  { label: 'Experience', href: '#experience' },
+  { label: 'Education', href: '#education' },
   { label: 'Achievements', href: '#achievements' },
   { label: 'Contact', href: '#contact' },
 ];
@@ -256,50 +257,34 @@ export default function App() {
           <div className="container">
             <div className="section-header">
               <span className="section-eyebrow">01 / About</span>
-              <h2 className="section-title">Developer Background</h2>
+              <h2 className="section-title">About Me</h2>
             </div>
 
-            <div className="about-grid">
-              <div className="card about-text">
-                <div className="about-profile">
-                  <img
-                    src="/suman-profile.jpg"
-                    alt="Suman Anand"
-                    className="about-avatar"
-                  />
-                  <div>
-                    <h3 className="about-profile-name">{PROFILE.name}</h3>
-                    <p className="about-profile-sub">
-                      Full Stack Developer · React.js · Android
-                    </p>
-                  </div>
+            <div className="card about-text">
+              <div className="about-profile">
+                <img
+                  src="/suman-profile.jpg"
+                  alt="Suman Anand"
+                  className="about-avatar"
+                />
+                <div>
+                  <h3 className="about-profile-name">{PROFILE.name}</h3>
+                  <p className="about-profile-sub">
+                    Full-Stack Developer · React.js · Android Developer
+                  </p>
                 </div>
-                <p>
-                  I am a Computer Science & Engineering undergraduate focused on building practical,
-                  reliable software products—from responsive React.js web applications to native
-                  Android apps published on the Google Play Store.
-                </p>
-                <p>
-                  Through projects like <strong>BeuWallah</strong>, <strong>KitabWallah</strong>,
-                  and <strong>TECHयुग&apos;26</strong>, I have worked across frontend interfaces,
-                  order processing logic, Firebase cloud integration, and campus-scale technical
-                  coordination.
-                </p>
               </div>
-
-              <div className="card edu-item">
-                <span className="edu-badge">
-                  <GraduationCap size={13} style={{ verticalAlign: 'middle', marginRight: 6 }} />
-                  2024 – 2028
-                </span>
-                <h3 className="edu-degree">B.Tech in Computer Science & Engineering</h3>
-                <p className="edu-school">Government Engineering College, Gopalganj</p>
-                <p className="edu-uni">Bihar Engineering University (BEU)</p>
-                <p className="edu-uni" style={{ marginTop: 8, display: 'flex', alignItems: 'center', gap: 6 }}>
-                  <MapPin size={14} />
-                  {PROFILE.location}
-                </p>
-              </div>
+              <p>
+                I am a Computer Science &amp; Engineering undergraduate focused on building practical,
+                reliable software products—from responsive React.js web applications to native
+                Android apps published on the Google Play Store.
+              </p>
+              <p>
+                Through projects like <strong>BeuWallah</strong>, <strong>KitabWallah</strong>,
+                and <strong>TECHयुग&apos;26</strong>, I have worked across frontend interfaces,
+                order processing logic, Firebase Realtime Database integration, and campus-scale
+                technical coordination.
+              </p>
             </div>
           </div>
         </section>
@@ -333,46 +318,15 @@ export default function App() {
           </div>
         </section>
 
-        {/* Experience */}
-        <section id="experience" className="section">
-          <div className="container">
-            <div className="section-header">
-              <span className="section-eyebrow">03 / Experience</span>
-              <h2 className="section-title">Experience & Leadership</h2>
-            </div>
-
-            <div className="timeline">
-              {EXPERIENCE.map((item) => (
-                <article key={item.role} className="card">
-                  <div className="exp-header">
-                    <div>
-                      <h3 className="exp-role">{item.role}</h3>
-                      <p className="exp-org">{item.organization}</p>
-                    </div>
-                    <span className="exp-meta">
-                      {item.period} · {item.type}
-                    </span>
-                  </div>
-                  <ul className="exp-points">
-                    {item.points.map((point) => (
-                      <li key={point}>{point}</li>
-                    ))}
-                  </ul>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
-
         {/* Projects */}
         <section id="projects" className="section">
           <div className="container">
             <div className="section-header">
-              <span className="section-eyebrow">04 / Projects</span>
+              <span className="section-eyebrow">03 / Projects</span>
               <h2 className="section-title">Featured Projects</h2>
               <p className="section-subtitle">
-                Real-world applications and engineering work. Private repositories link to
-                public documentation showcases.
+                Real-world applications and engineering work. Private repositories are marked
+                clearly without exposing source code.
               </p>
             </div>
 
@@ -442,11 +396,66 @@ export default function App() {
           </div>
         </section>
 
+        {/* Experience */}
+        <section id="experience" className="section">
+          <div className="container">
+            <div className="section-header">
+              <span className="section-eyebrow">04 / Experience</span>
+              <h2 className="section-title">Experience & Leadership</h2>
+            </div>
+
+            <div className="timeline">
+              {EXPERIENCE.map((item) => (
+                <article key={item.role} className="card">
+                  <div className="exp-header">
+                    <div>
+                      <h3 className="exp-role">{item.role}</h3>
+                      <p className="exp-org">{item.organization}</p>
+                    </div>
+                    <span className="exp-meta">
+                      {item.period} · {item.type}
+                    </span>
+                  </div>
+                  <ul className="exp-points">
+                    {item.points.map((point) => (
+                      <li key={point}>{point}</li>
+                    ))}
+                  </ul>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Education */}
+        <section id="education" className="section">
+          <div className="container">
+            <div className="section-header">
+              <span className="section-eyebrow">05 / Education</span>
+              <h2 className="section-title">Academic Background</h2>
+            </div>
+
+            <div className="card edu-item">
+              <span className="edu-badge">
+                <GraduationCap size={13} style={{ verticalAlign: 'middle', marginRight: 6 }} />
+                2024 – 2028
+              </span>
+              <h3 className="edu-degree">B.Tech in Computer Science &amp; Engineering</h3>
+              <p className="edu-school">Government Engineering College, Gopalganj</p>
+              <p className="edu-uni">Bihar Engineering University (BEU)</p>
+              <p className="edu-uni" style={{ marginTop: 8, display: 'flex', alignItems: 'center', gap: 6 }}>
+                <MapPin size={14} />
+                {PROFILE.location}
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* Achievements */}
         <section id="achievements" className="section">
           <div className="container">
             <div className="section-header">
-              <span className="section-eyebrow">05 / Achievements</span>
+              <span className="section-eyebrow">06 / Achievements</span>
               <h2 className="section-title">Milestones & Recognition</h2>
             </div>
 
@@ -469,7 +478,7 @@ export default function App() {
         <section id="contact" className="section">
           <div className="container">
             <div className="section-header">
-              <span className="section-eyebrow">06 / Contact</span>
+              <span className="section-eyebrow">07 / Contact</span>
               <h2 className="section-title">Let&apos;s Connect</h2>
               <p className="section-subtitle">
                 Looking for React.js, Frontend, or Full Stack Developer internships and

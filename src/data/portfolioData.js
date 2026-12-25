@@ -19,19 +19,19 @@ export const SKILL_GROUPS = [
     items: ['HTML5', 'CSS3', 'JavaScript', 'React.js'],
   },
   {
-    title: 'Backend & Cloud',
-    description: 'Server-side logic, authentication, and real-time cloud databases.',
-    items: ['PHP', 'Firebase'],
+    title: 'Backend & Database',
+    description: 'Server-side logic, authentication, and structured/real-time databases.',
+    items: ['PHP', 'Firebase', 'Firebase Realtime Database', 'MySQL'],
   },
   {
-    title: 'Mobile Development',
-    description: 'Native Android applications built for performance and usability.',
-    items: ['Android Development (Java, XML)', 'Java'],
+    title: 'Programming & Android',
+    description: 'Core programming languages and native Android application development.',
+    items: ['Java', 'Python', 'Android (Java, XML)'],
   },
   {
-    title: 'Languages & Tooling',
-    description: 'Core programming languages and daily development workflow tools.',
-    items: ['Python', 'Git & GitHub'],
+    title: 'Tools & Workflow',
+    description: 'Version control, IDEs, and daily development environment.',
+    items: ['Git', 'GitHub', 'VS Code', 'Android Studio'],
   },
 ];
 
@@ -150,6 +150,28 @@ export const PROJECTS = [
     stack: ['HTML5', 'CSS3', 'JavaScript', 'React.js'],
     links: [],
     visibility: 'Private Repository',
+  },
+  {
+    id: 'beusmartprep',
+    title: 'BEUSmartPrep',
+    category: 'Web',
+    tagline: 'Academic Preparation & BEU Syllabus Dataset',
+    description:
+      'Open-source structured syllabus dataset for Bihar Engineering University (BEU) B.Tech students, organizing engineering branches, semesters, subjects, credits, and unit-wise topics.',
+    highlights: [
+      'Branch-wise and semester-wise BEU curriculum data',
+      'Unit-level syllabus breakdown in structured JSON',
+      'Supports BeuWallah and student academic tools',
+    ],
+    stack: ['JSON', 'JavaScript', 'Python'],
+    links: [
+      {
+        label: 'GitHub Repo',
+        url: 'https://github.com/sumanand/BEUSmartPrep',
+        primary: true,
+      },
+    ],
+    visibility: 'Public Repository',
   },
   {
     id: 'yt-downloader',
