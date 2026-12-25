@@ -6,7 +6,7 @@ export const PROFILE = {
     'B.Tech Computer Science & Engineering student (2024–2028) at Government Engineering College, Gopalganj (Bihar Engineering University). Focused on React.js, JavaScript, Firebase, PHP, and Android Development.',
   location: 'Gopalganj / Sheikhpura, Bihar, India',
   email: 'sumanshk13@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/suman-anand-dev/',
+  linkedin: 'https://www.linkedin.com/in/suman-beuwallah/',
   github: 'https://github.com/sumanand',
   playStore: 'https://play.google.com/store/apps/details?id=in.gecgtech.beuwallah_syllabusmockapp',
   availability: 'Open to React.js, Frontend & Full Stack Developer Internships',

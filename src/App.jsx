@@ -236,6 +236,19 @@ export default function App() {
 
             <div className="about-grid">
               <div className="card about-text">
+                <div className="about-profile">
+                  <img
+                    src="/suman-profile.jpg"
+                    alt="Suman Anand"
+                    className="about-avatar"
+                  />
+                  <div>
+                    <h3 className="about-profile-name">{PROFILE.name}</h3>
+                    <p className="about-profile-sub">
+                      Full Stack Developer · React.js · Android
+                    </p>
+                  </div>
+                </div>
                 <p>
                   I am a Computer Science & Engineering undergraduate focused on building practical,
                   reliable software products—from responsive React.js web applications to native
@@ -473,7 +486,7 @@ export default function App() {
                       <Linkedin size={18} color="#38bdf8" />
                       <div>
                         <div className="contact-label">LinkedIn</div>
-                        <div className="contact-value">linkedin.com/in/suman-anand-dev</div>
+                        <div className="contact-value">linkedin.com/in/suman-beuwallah</div>
                       </div>
                     </div>
                     <ExternalLink size={15} color="#71717a" />

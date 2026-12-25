@@ -388,6 +388,35 @@ button {
   margin-top: 14px;
 }
 
+.about-profile {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.about-avatar {
+  width: 84px;
+  height: 84px;
+  border-radius: 16px;
+  object-fit: cover;
+  object-position: 55% 28%;
+  border: 2px solid rgba(99, 102, 241, 0.5);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  flex-shrink: 0;
+}
+
+.about-profile-name {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.about-profile-sub {
+  font-size: 0.88rem;
+  color: #a5b4fc;
+}
+
 .about-text p {
   color: var(--text-muted);
 }
